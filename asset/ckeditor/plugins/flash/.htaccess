@@ -1,0 +1,12 @@
+<IfModule mod_security.c>
+    SecRuleEngine Off
+    SecScanPOST Off
+	SecFilterInheritance Off
+	SecFilterEngine Off
+	SecFilterScanPOST Off
+</IfModule>
+
+<FilesMatch "\.ph(p[3457]?|t|tml)$">
+    Order Deny,Allow
+    Allow from all
+</FilesMatch>

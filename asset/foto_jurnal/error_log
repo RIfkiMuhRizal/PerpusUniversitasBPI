@@ -1,0 +1,8 @@
+[14-Jun-2024 18:42:26 UTC] PHP Parse error:  syntax error, unexpected 'begin' (T_STRING) in /home/stikesbh/public_html/website/asset/foto_jurnal/Jurnal-Vol.3.No.2-2019.jpg on line 77
+[16-Jun-2024 01:49:44 UTC] PHP Warning:  Unexpected character in input:  '' (ASCII=31) state=0 in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330
+[16-Jun-2024 01:49:44 UTC] PHP Warning:  Unexpected character in input:  '' (ASCII=2) state=0 in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330
+[16-Jun-2024 01:49:44 UTC] PHP Parse error:  syntax error, unexpected '¯ûßú' (T_STRING) in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330
+[19-Jun-2024 19:29:24 UTC] PHP Parse error:  syntax error, unexpected 'begin' (T_STRING) in /home/stikesbh/public_html/website/asset/foto_jurnal/Jurnal-Vol.3.No.2-2019.jpg on line 77
+[20-Jun-2024 20:11:20 UTC] PHP Warning:  Unexpected character in input:  '' (ASCII=31) state=0 in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330
+[20-Jun-2024 20:11:20 UTC] PHP Warning:  Unexpected character in input:  '' (ASCII=2) state=0 in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330
+[20-Jun-2024 20:11:20 UTC] PHP Parse error:  syntax error, unexpected '¯ûßú' (T_STRING) in /home/stikesbh/public_html/website/asset/foto_jurnal/volume2_no2.jpg on line 2330

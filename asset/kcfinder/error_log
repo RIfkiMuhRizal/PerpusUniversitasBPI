@@ -1,0 +1,12 @@
+[25-Jun-2024 08:45:46 UTC] PHP Warning:  require(core/class/uploader.php): Failed to open stream: No such file or directory in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php on line 26
+[25-Jun-2024 08:45:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'core/class/uploader.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php:26
+Stack trace:
+#0 /home/stikesbh/public_html/website/asset/kcfinder/upload.php(17): {closure}()
+#1 {main}
+  thrown in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php on line 26
+[25-Jun-2024 08:45:51 UTC] PHP Warning:  require(core/class/browser.php): Failed to open stream: No such file or directory in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php on line 28
+[25-Jun-2024 08:45:51 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'core/class/browser.php' (include_path='.:/opt/alt/php80/usr/share/pear:/opt/alt/php80/usr/share/php:/usr/share/pear:/usr/share/php') in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php:28
+Stack trace:
+#0 /home/stikesbh/public_html/website/asset/kcfinder/browse.php(17): {closure}()
+#1 {main}
+  thrown in /home/stikesbh/public_html/website/asset/kcfinder/core/autoload.php on line 28

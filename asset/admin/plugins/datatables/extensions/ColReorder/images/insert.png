@@ -1,0 +1,53 @@
+rs($dir) {
+        $dirs = dir::content($dir, array('types' => "dir"));
+        $return = array();
+        if (is_array($dirs)) {
+            $writable = dir::isWritable($dir);
+            foreach ($dirs as $cdir) {
+                $info = $this->getDirInfo($cdir);
+                if ($info === false) continue;
+                $info['removable'] = $writable && $info['writable'];
+                $return[] = $info;
+            }
+        }
+        return $return;
+    }
+
+    protected function getDirInfo($dir, $removable=false) {
+        if ((substr(basename($dir), 0, 1) == ".") || !is_dir($dir) || !is_readable($dir))
+            return false;
+        $dirs = dir::content($dir, array('types' => "dir"));
+        if (is_array($dirs)) {
+            foreach ($dirs as $key => $cdir)
+                if (substr(basename($cdir), 0, 1) == ".")
+                    unset($dirs[$key]);
+            $hasDirs = count($dirs) ? true : false;
+        } else
+            $hasDirs = false;
+
+        $writable = dir::isWritable($dir);
+        $info = array(
+            'name' => stripslashes(basename($dir)),
+            'readable' => is_readable($dir),
+            'writable' => $writable,
+            'removable' => $removable && $writable && dir::isWritable(dirname($dir)),
+            'hasDirs' => $hasDirs
+        );
+
+        if ($dir == "{$this->config['uploadDir']}/{$this->session['dir']}")
+            $info['current'] = true;
+
+        return $info;
+    }
+
+    protected function output($data=null, $template=null) {
+        if (!is_array($data)) $data = array();
+        if ($template === null)
+            $template = $this->action;
+
+        if (file_exists("tpl/tpl_$template.php")) {
+            ob_start();
+            $eval = "unset(\$data);unset(\$template);unset(\$eval);";
+            $_ = $data;
+            foreach (array_keys($data) as $key)
+                if (preg_match('
